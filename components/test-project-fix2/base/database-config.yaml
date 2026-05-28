@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: test-project-fix2-database-config
+data:
+  VECTORDB_HOST: "test-project-fix2-database"
+  VECTORDB_PORT: "8000"
